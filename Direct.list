@@ -19,7 +19,7 @@ DOMAIN,v4.666666.host
 DOMAIN,4.ipw.cn
 DOMAIN,ip.3322.net
 DOMAIN,loiey.top
-DOMAIN,younoyes.com
+DOMAIN-SUFFIX,younoyes.com
 # MyList
 # 域名后缀匹配
 DOMAIN-SUFFIX,time.windows.com
